@@ -13,6 +13,8 @@ jobs:
             - name: 'echo step'
               run: |
                 echo "Hello world...from github hosted runners"
+                echo "say hello"
+            
                 
                     
 
