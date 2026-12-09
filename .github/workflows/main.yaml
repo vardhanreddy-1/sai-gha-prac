@@ -14,8 +14,14 @@ jobs:
               run: |
                 echo "Hello world...from github hosted runners"
                 echo "say hello"
-            
-                
+            - name: 'Branch and Repo details'
+              run: |
+                   echo "This workflow is running on branch - ${{ github.ref_name }}"
+                   echo "This workflow is running on repository - ${{github.repository}}"
+            - name: 'Github hosted runner os details'
+              run: |
+                   echo "The OS of the github hosted runner - ${{runner.os}}"
+
                     
 
 
