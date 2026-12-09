@@ -1,0 +1,23 @@
+name: 'Sample - hello world workflow'
+
+on:
+    push:
+        branches:
+            - main
+
+jobs:
+      helloworldjob:
+        name: 'Wishing hello world job'
+        runs-on: 'ubuntu-latest'
+        steps:
+            - name: 'echo step'
+              run: |
+                echo "Hello world...from github hosted runners"
+                
+                    
+
+
+        
+
+
+
